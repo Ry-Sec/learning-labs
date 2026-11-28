@@ -6,3 +6,4 @@
 | **[Lab04](./04-packet-analysis-LAN-Web/)**                | Analyse de paquets en réseau LAN et réseau Internet                                           | 25/11/26 |
 | **[Lab05](./05-ARP-frames-inspection-Wireshark/)**        | Examen de trames ARP avec Wireshark, Win11 Entreprise et Proxmox VE                           | 26/11/26 |
 | **[Lab06](./06-ARP-frames-analysis-Wireshark/)**          | Analyse de trames ARP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 27/11/26 |
+| **[Lab07](./07-DNS-TCP-HTTP-message-analysis-Wireshark/)**          | Analyse des échanges DNS, TCP et HTTP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 28/11/26 |
