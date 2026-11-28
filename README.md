@@ -3,9 +3,9 @@
 ## 1. Objectif de ce dépôt
 Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste SOC Niveau 1, et pour maintenir une pratique régulière visible, vous trouverez ici mes dépôts de travaux pratiques détaillant mes laboratoires en réseau et en cybersécurité, à partir des formations suivantes :
 * **Cisco Junior Cybersecurity Analyst** (en cours):
-    * Networking Basics (*certificat obtenu le 25/11/2026*)
-    * **Networking devices and Initial Configuration** (actuellement ici)
-    * Introduction to Cybersecurity 
+    * Networking Basics (*certificat obtenu le 25/11/26*)
+    * Networking devices and Initial Configuration (*certificat obtenu le 28/11/26*)
+    * **Introduction to Cybersecurity** (actuellement ici)
     * Endpoint Security
     * Network Defense
     * Cyber Threat Management
@@ -22,7 +22,7 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 | **[Lab04](./01-network-labs/04-packet-analysis-LAN-Web/)**                | Analyse de paquets en réseau LAN et réseau Internet                                           | 25/11/26 |
 | **[Lab05](./01-network-labs/05-ARP-frames-inspection-Wireshark/)**        | Examen de trames ARP avec Wireshark, Win11 Entreprise et Proxmox VE                           | 26/11/26 |
 | **[Lab06](./01-network-labs/06-ARP-frames-analysis-Wireshark/)**          | Analyse de trames ARP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 27/11/26 |
-| **[Lab07](./07-DNS-TCP-HTTP-message-analysis-Wireshark/)**          | Analyse des échanges DNS, TCP et HTTP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 28/11/26 |
+| **[Lab07](./01-network-labs/07-DNS-TCP-HTTP-message-analysis-Wireshark/)**          | Analyse des échanges DNS, TCP et HTTP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 28/11/26 |
 
 ### Cybersécurité 
 * *(À venir)*
