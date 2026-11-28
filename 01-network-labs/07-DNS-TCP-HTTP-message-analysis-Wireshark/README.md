@@ -16,7 +16,7 @@
 
 *Figure 1 : L'ensemble de la configuration IP de VM01 ; quelques addresses masquées par sécurité.*
 
-* Utiliser curl pour récupérer une page web depuis http://example.com. Eviter un navigateur pour réduire les bruits de fond réseau.
+* Utiliser curl pour récupérer une page web depuis http://example.com. Éviter un navigateur pour réduire les bruits de fond réseau.
 
 <img src="images/curl-example.png" width="500">
 
@@ -51,7 +51,7 @@ Nous voyons ici la pile protocolaire, correspondant à la première trame de mes
 
 On voit que la VM01 (adresse MAC `ba:4c`) envoie localement cette trame au serveur DNS (`3c:68`), qui contient des données de type IPv6 (Type : `0x86dd`).
 
-Dans le paquet IPv6 désencapsulées on voit qu'il est pour le serveur DNS et que les données sont sous le format UPD.
+Dans le paquet IPv6 désencapsulé, la destination est bien l'adresse IPv6 du serveur DNS et les données sont indiquées sous le format UDP.
 
 </td>
   </tr>
@@ -134,7 +134,7 @@ Dans les données HTTP de cette trame nous voyons la méthode GET qui demande au
     </td>
     <td width="50%" style="text-align: justify;">
 
-L'envoie de la page web s'est fait avec succès en deux trames contenant chacune un segment TCP.
+L'envoi de la page web s'est fait avec succès en deux trames contenant chacune un segment TCP.
 
 </td>
   </tr>
