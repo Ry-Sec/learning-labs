@@ -14,8 +14,8 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 ---
 ## 2. Index des labs réalisés
 ### Réseaux 
-| Lab                                                       | Titre                                                                                         | Date     |
-| --------------------------------------------------------- | --------------------------------------------------------------------------------------------- | -------- |
+| Lab | Titre | Date |
+| ----| ----- | ---- |
 | **[Lab01](./01-network-labs/01-basic-router-ip-config/)**                 | Configuration fondamentale de routeur et familiarisation avec le logiciel Cisco Packet Tracer | 22/11/26 |
 | **[Lab02](./01-network-labs/02-DHCP-staticIP-config-packet-inspection/)** | Configuration DHCP et IPv4 statique ainsi qu'inspection de paquets                            | 23/11/26 |
 | **[Lab03](./01-network-labs/03-packet-analysis-NAT-local-distant/)**      | Inspection et analyse de paquets dans un réseau local et distant                              | 24/11/26 |
@@ -25,7 +25,11 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 | **[Lab07](./01-network-labs/07-DNS-TCP-HTTP-message-analysis-Wireshark/)**          | Analyse des échanges DNS, TCP et HTTP avec Wireshark, Win11, Entreprise et Proxmox VE                         | 28/11/26 |
 
 ### Cybersécurité 
-* *(À venir)*
+#### LetsDefend
+| Lab | Titre | Date |
+| ----| ----- | ---- |
+| **[Lab01](./02-security-labs/01-LetsDefend/01-Exploitation-Detected%20-SOC335/)**          | Exploitation Detected (SOC335) | 30/11/26  |
+
 
 ---
 ## 3. Outils et Environnements utilisés
