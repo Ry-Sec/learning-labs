@@ -1,13 +1,24 @@
 # Lab07 : Analyse des échanges DNS, TCP et HTTP avec Wireshark
 ## 1. Informations Générales
-| | |
-| :--- | :--- |
-| **Date** | 28/11/2026 |
-| **Outils** | • Wireshark<br>• Infrastructure Virtualisée :<br>&nbsp;&nbsp;◦ Hyperviseur T1 : Proxmox VE 9.2.2<br>&nbsp;&nbsp;◦ CPU : I7-7700K (4 coeurs / 8 threads avec Hyper-Threading @4,2 Ghz)<br>&nbsp;&nbsp;◦ RAM : 16 Go DDR4 CL16 (3200 Mhz)<br>&nbsp;&nbsp;◦ Stockage : 1 To SSD NVMe<br>• Machines Virtuelles Principales (VM 100) :<br>&nbsp;&nbsp;◦ OS : Windows 11 Enterprise (64-bit)<br>&nbsp;&nbsp;◦ vCPU : 4 vCPU<br>&nbsp;&nbsp;◦ RAM : 4 Go alloués<br>&nbsp;&nbsp;◦ Stockage : 32 Go |
-| **Objectifs** | • [Identifier les adresses du réseau et capturer des trames](#21-identification-des-adresses-du-réseau-et-capture-de-trames)<br>• [Analyser les échanges DNS](#22-analyse-des-échanges-dns)<br>• [Analyser les échanges TCP et HTTP](#23-analyse-des-échanges-tcp-et-http)<br>• [Bilan](#3-bilan) |  |
-| **Remarque** | Les informations sensibles tels que l'adresse IPv6 permanente et temporaire du VM01, l'adresse DNS et l'adresse MAC du routeur sont masquées. |
-|  |
-
+* **Date** : 30/11/2026
+* **Outil** : 
+    * *View ARP Traffic in Wireshark.html* (Cisco)
+    * Wireshark
+    * Infrastructure Virtualisée 
+        * Hyperviseur T1 : Proxmox VE 9.2.2
+        * CPU : I7-7700K (4 coeurs / 8 threads avec Hyper-Threading @4,2 Ghz)
+        * RAM : 16 Go DDR4 CL16 (3200 Mhz)
+        * Stockage : 1 To SSD NVMe
+    * Machines Virtuelles Principales (VM 100 et VM 101)
+        * OS : Windows 11 Enterprise (64-bit)
+        * vCPU : 4 vCPU 
+        * RAM : 4 Go alloués
+        * Stockage : 32 Go 
+* **Objectifs** : 
+    * [Capturer des trames ARP](#21-capture-de-trames--arp)
+    * [Analyser des trames ARP](#22-analyse-de-trames-arp)
+* **Remarque** : Les informations sensibles tels que l'adresse MAC du routeur sont masquées.
+* [Bilan](#3-bilan)
 ## 2. Étapes
 ### 2.1. Identification des adresses du réseau et capture de trames
 * Utiliser ipconfig/all pour identifier les adresses du réseau.
