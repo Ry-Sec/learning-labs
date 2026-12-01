@@ -86,3 +86,5 @@ Sur 172.16.17.88 (MarkPRD) : ransomware `ab.exe` (hash : `0b486fe0503524cfe4726a
 ### 3. Bilan
 Alerte réalisée en 30 minutes. Cet exercice m'a permis de me familiariser avec le regroupement d'informations pertinentes de plusieurs anomalies sur un même périphérique. Le trojan montre l'importance de sensibiliser les employés à ne pas cliquer sur des documents inconnus.
 
+Quelques hésitations sur la manière de hiérarchiser les preuves et de synthétiser clairement le rapport final. Absence de formation précise à ce niveau pour le moment.
+
