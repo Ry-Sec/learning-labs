@@ -45,7 +45,7 @@ Source IP `113.161.158.12` malveillante (Vietnam)
     </td>
     <td width="50%">
 
-Attaque brute-force, 3 tentatives avec les identifiants de `monica@letsdefend.io`. Accès bloqué. Code OTP généré et envoyer à l'adresse email de l'utilisateur pour se connecter. 
+Attaque brute-force, 3 tentatives avec les identifiants de `monica@letsdefend.io`. Accès bloqué. Code OTP généré et envoyé à l'adresse email de l'utilisateur pour se connecter. 
 
 </td>
   </tr>
