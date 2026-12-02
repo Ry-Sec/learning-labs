@@ -1,14 +1,8 @@
 # Lab02 : Ransomware Detected (SOC145)
 ## 1. Informations Générales
-* **Date** : 01/12/2026
-* **Outil** : 
-    * LetsDefend.io alerte SOC145
-* **Objectifs** : 
-    * [Monitoring](#21-monitoring)
-    * [Scoping](#22-scoping)
-    * [Qualification et décision](#23-qualification-et-décision)
-    * [Reporting](#24-reporting)
-    * [Bilan](#3-bilan)
+* **Date :** 01/12/2026
+* **Outil / Alerte :** LetsDefend.io – Alerte SOC145
+* **Objectifs :** [Monitoring](#21-monitoring), [Scoping](#22-scoping), [Qualification et décision](#23-qualification-et-décision), [Reporting](#24-reporting) et [Bilan](#3-bilan).
 
 ## 2. Étapes
 ### 2.1. Monitoring
@@ -84,7 +78,7 @@ Artefacts :
 Sur 172.16.17.88 (MarkPRD) : ransomware `ab.exe` (hash : `0b486fe0503524cfe4726a4022fa6a68`), action permise, le 28/08/2020. Trojan `BAL_GB9684140238GE.doc` (hash `ac596d282e2f9b1501d66fce5a451f00`) contacte page web malware `http://thuening.de/cgi-bin/uo9wm/`, ip : `81.169.145.105`. Et requête de page web suspicieuse `http://nuangaybantiep.xyz` le 02/02/2021. 
 
 ### 3. Bilan
-Alerte réalisée en 30 minutes. Cet exercice m'a permis de me familiariser avec le regroupement d'informations pertinentes de plusieurs anomalies sur un même périphérique. Le trojan montre l'importance de sensibiliser les employés à ne pas cliquer sur des documents inconnus.
+Clôture de l'alerte en 30 minutes. Cet exercice m'a permis de me familiariser avec le regroupement d'informations pertinentes de plusieurs anomalies sur un même périphérique. Le trojan montre l'importance de sensibiliser les employés à ne pas cliquer sur des documents inconnus.
 
 Quelques hésitations sur la manière de hiérarchiser les preuves et de synthétiser clairement le rapport final. Absence de formation précise à ce niveau pour le moment.
 
