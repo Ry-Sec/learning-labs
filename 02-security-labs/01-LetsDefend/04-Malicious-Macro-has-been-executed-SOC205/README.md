@@ -1,5 +1,5 @@
 # Lab04 : Malicious Macro has been executed (SOC205)
-## 1. Informations Générales & Résumé
+## 1. Résumé
 * **Date :** 04/12/2026
 * **Outil / Alerte :** LetsDefend.io – Alerte SOC205 (EventID 231)
 * **Verdict :** **True Positive – Exécution de malware confirmée (Macro Downloader)**
@@ -27,7 +27,7 @@ Suite à un email de phishing, l'utilisatrice Jayne (`172.16.17.198`) a extrait 
   <tr>
     <td width="40%">
       <img src="images/virustotal-edit1-invoice.docm.png" width="100%">
-         <img src="Images/email-phishing-Jayne.png" width="100%">
+         <img src="images/email-phishing-Jayne.png" width="100%">
         <img src="images/log-malware-Jayne.png" width="100%">
     </td>
     <td width="50%">
@@ -60,7 +60,7 @@ Trouvé ultérieurement (voir bilan) :
 * **Désactiver les macros** par défaut sur les postes utilisateurs qui n'en ont pas besoin.
 * **Prévenir l'utilisatrice** `Jayne` de ne pas ouvrir de pièces jointes chiffrées envoyées par des inconnus.
 
-## 5. Bilan
+## 6. Bilan
 ![alt text](images/C2-access.png)  
 En me fiant trop à l'absence d'informations dans Endpoint Security, j'ai raté le fait que le C2 a bien été contacté. Heureusement, l'hôte est isolé, mais ça aurait été grave dans de vraies conditions.
 
