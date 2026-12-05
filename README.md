@@ -6,8 +6,8 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
     * Networking Basics (*certificat obtenu le 25/11/26*)
     * Networking devices and Initial Configuration (*certificat obtenu le 28/11/26*)
     * Introduction to Cybersecurity (*certificat obtenu le 29/11/26*)
-    * **Endpoint Security** (actuellement ici)
-    * Network Defense
+    * Endpoint Security* (*certificat obtenu le 05/12/26*)
+    * **Network Defense** (actuellement ici)
     * Cyber Threat Management
 
 * **Alertes LetsDefend (en cours)**
